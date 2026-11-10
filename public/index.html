@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jambo Coin Wallet</title>
+</head>
+
+<body>
+
+    <h1>🇰🇪 Jambo Coin Wallet</h1>
+
+    <p id="tokenInfo">
+        Loading token information...
+    </p>
+
+    <button id="connectButton">
+        Connect MetaMask
+    </button>
+
+    <p>
+        <strong>Wallet:</strong>
+        <span id="wallet">Not connected</span>
+    </p>
+
+    <hr>
+
+    <h2>JB Balance</h2>
+
+    <p id="balance">
+        -
+    </p>
+
+    <hr>
+
+    <h2>Send JB</h2>
+
+    <label for="recipient">
+        Recipient address:
+    </label>
+
+    <br>
+
+    <input
+        id="recipient"
+        type="text"
+        placeholder="0x..."
+        size="50"
+    >
+
+    <br><br>
+
+    <label for="amount">
+        Amount:
+    </label>
+
+    <br>
+
+    <input
+        id="amount"
+        type="number"
+        placeholder="1"
+        step="any"
+        min="0"
+    >
+
+    <br><br>
+
+    <button id="sendButton">
+        Send JB
+    </button>
+
+    <p id="status">
+        -
+    </p>
+
+    <hr>
+
+    <h2>Transaction History</h2>
+
+    <div id="history">
+        Connect your wallet to load transactions.
+    </div>
+
+    <hr>
+
+    <p>
+        Network: Ethereum Sepolia
+    </p>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.15.0/dist/ethers.umd.min.js"></script>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
